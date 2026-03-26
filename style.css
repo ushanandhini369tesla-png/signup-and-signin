@@ -1,0 +1,118 @@
+body {
+        font-family: Arial, sans-serif;
+        /* background: #b61c1c; */
+        /* display: flex; */
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+    .container {
+       background: rgba(0, 0, 0, 0.5);
+        color: #f1f1f1;
+        padding: 30px;
+        border-radius: 8px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        width: 300px;
+       margin-left: 500px;
+       height: auto;
+       
+    }
+   
+    h2 {
+        text-align: center;
+    }
+    input {
+        width: 90%;
+        padding: 10px;
+        margin: 8px 2px;
+        border: 2px solid #ccc;
+        border-radius: 4px;
+       
+    }
+    button {
+        width: 100%;
+        padding: 10px;
+        background: #28a745;
+        color: white;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+       
+    }
+    input::placeholder{
+        color: black;
+    }
+    button:hover {
+        background: #218838;
+    }
+    .error {
+        color: red;
+        font-size: 0.9em;
+    }
+
+
+     .vid{
+    display: flex; 
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 150px;
+
+     
+} 
+
+.heading{
+   font-style: oblique;
+    color: white;
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   font-weight:900;
+   font-size: 60px;
+   margin-top: 0;
+   justify-content: center;
+}
+
+
+#myVideo {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  min-width: 100%;
+  min-height: 70%;
+  z-index: -2;
+}
+a{
+    font-weight: bolder;
+    color: rgb(6, 6, 252);
+}
+
+
+
+
+@media(min-width:1200px){
+   .vid{
+        width: 90%;
+    }
+    .container{
+        justify-content: center;
+    }
+   
+}
+
+
+@media(min-width:991px)
+{
+   
+    .vid{
+        width: 85%;
+    }
+    
+}
+
+
+@media(min-width:768px){
+   
+
+    .vid{
+        width: 75%;
+    }
+}
